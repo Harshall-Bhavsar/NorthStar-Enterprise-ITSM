@@ -9,7 +9,7 @@
 | Related Business Requirement | BR-001 |
 | Related User Story | US-001 |
 | Status | Proposed — Pending detailed stakeholder validation |
-| Prepared By | Business Analyst |
+| Prepared By | Harshal Bhavsar |
 
 ## 1. Purpose
 
