@@ -8,7 +8,7 @@
 | Title | Central IT Support Platform |
 | Priority | Must Have |
 | Stakeholder | Head of IT |
-| Product | Northstar Enterprise ITSM |
+| Product | NorthStar Enterprise ITSM |
 | Theme | Employee Service Experience |
 | Epic | Central IT Support |
 | User Story | US-001 |
@@ -18,7 +18,7 @@
 
 ## 2. Business Requirement
 
-Northstar Bank requires a central IT support platform through which employees can submit IT incidents, raise service requests and track their progress. Incident Management and Service Request Management must operate as distinct processes while remaining accessible through a common employee-facing entry point. The platform must provide controlled access based on user roles.
+NorthStar Bank requires a central IT support platform through which employees can submit IT incidents, raise service requests and track their progress. Incident Management and Service Request Management must operate as distinct processes while remaining accessible through a common employee-facing entry point. The platform must provide controlled access based on user roles.
 
 ## 3. User Story — US-001
 
