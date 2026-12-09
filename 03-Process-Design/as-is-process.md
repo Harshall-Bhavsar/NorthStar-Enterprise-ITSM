@@ -8,7 +8,7 @@
 | Document ID | ASIS-001 |
 | Related Business Requirement | BR-001 |
 | Status | Draft — Pending stakeholder validation |
-| Prepared By | Harshal Bhavsar | Business Analyst |
+| Prepared By | Harshal Bhavsar |
 
 ## 1. Purpose
 
