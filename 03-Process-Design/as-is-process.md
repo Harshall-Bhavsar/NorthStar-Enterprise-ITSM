@@ -1,10 +1,10 @@
-# Northstar Enterprise ITSM
+# NorthStar Enterprise ITSM
 ## As-Is Process — Current IT Support
 
 | Attribute | Details |
 |---|---|
-| Project | Northstar Enterprise ITSM |
-| Organisation | Northstar Bank Ltd. |
+| Project | NorthStar Enterprise ITSM |
+| Organisation | NorthStar Bank Ltd. |
 | Document ID | ASIS-001 |
 | Related Business Requirement | BR-001 |
 | Status | Draft — Pending stakeholder validation |
@@ -12,7 +12,7 @@
 
 ## 1. Purpose
 
-This document captures the current IT support process at Northstar Bank, including how employees submit IT issues and service requests, how approvals are handled, and how support teams process and communicate the outcome.
+This document captures the current IT support process at NorthStar Bank, including how employees submit IT issues and service requests, how approvals are handled, and how support teams process and communicate the outcome.
 
 The objective is to identify operational inefficiencies and establish a baseline for designing the future-state process.
 
