@@ -31,16 +31,28 @@ Employees receive email communication when requests are rejected or completed. T
 ## 3. As-Is Process Flow
 
 1. Employee identifies an IT issue or service requirement.
-2. Employee sends an email to their manager.
-3. Manager reviews the submission.
-4. Where approval is required:
-   - Manager approves or rejects the submission.
-   - Rejected submissions are communicated to the employee by email.
-   - Approved submissions are forwarded to the relevant support department.
-5. The support department receives the email.
-6. Support personnel manually create a ticket in the existing system.
-7. The support team processes the ticket.
-8. Upon completion, the support team emails the employee.
+2. Employee submits the issue or service request to their respective manager through email.
+3. Manager receives and reviews the submission.
+4. The manager determines the review outcome:
+
+   **A. Approved submission**
+   - Manager approves the submission.
+   - Manager forwards it to the relevant support department.
+   - Support personnel manually create a ticket in the existing system.
+   - Support team processes the ticket.
+
+   **B. Incomplete submission**
+   - Manager returns the submission to the employee for additional information or corrections.
+   - Employee refines the submission.
+   - Employee resends the corrected submission to the same manager.
+   - Manager reviews the submission again.
+   - If approved, the manager forwards it to the relevant support department.
+
+   **C. Rejected submission**
+   - Manager rejects the submission.
+   - Manager communicates the rejection to the employee through email.
+
+5. Once the support team completes the work, it emails the employee to communicate completion.
 
 ## 4. Current-State Process Characteristics
 
