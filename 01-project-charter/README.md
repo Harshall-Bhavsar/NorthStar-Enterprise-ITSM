@@ -1,9 +1,9 @@
-# Northstar Enterprise ITSM
+# NorthStar Enterprise ITSM
 ## Project Charter
 
 ### 1. Project Overview
 
-Northstar Enterprise ITSM is a simulated enterprise ServiceNow IT Service Management implementation for Northstar Bank Ltd., a fictional Indian financial services organisation.
+NorthStar Enterprise ITSM is a simulated enterprise ServiceNow IT Service Management implementation for NorthStar Bank Ltd., a fictional Indian financial services organisation.
 
 ### 2. Project Vision
 
