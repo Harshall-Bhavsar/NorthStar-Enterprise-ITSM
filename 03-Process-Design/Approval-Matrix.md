@@ -58,6 +58,21 @@ Incident response must not be delayed by approval requirements intended for reme
 | Restricted distribution list | Reporting Manager → Group Owner |
 | Privileged group access | Reporting Manager → Group Owner → Information Security |
 
+## Approval Rule Management
+
+**Design Decision:** Approval requirements shall be maintained centrally through configurable approval rules rather than duplicated as hardcoded conditions across individual workflows.
+
+**Business Requirements:**
+- Approval rules shall be mapped to request types and their classifications.
+- Each rule shall define the required approver role and approval sequence.
+- Only authorised administrators shall be permitted to maintain approval rules.
+- Changes to approval rules shall follow controlled change management and retain an audit history.
+- If no matching approval rule is found, the request shall not bypass approval. It must be flagged for authorised review.
+
+**Design Principle:** Prefer ServiceNow out-of-the-box capabilities and configuration wherever practical. Avoid unnecessary custom development.
+
+**Purpose:** This approach supports maintainability, consistent policy enforcement, easier knowledge transfer (KT), and future policy changes.
+
 ## 5. Approval Workflow Rules
 
 1. Sequential approvals must be completed in the specified order.
