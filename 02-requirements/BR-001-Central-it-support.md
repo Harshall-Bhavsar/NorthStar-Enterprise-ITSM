@@ -1,0 +1,56 @@
+# BR-001 — Central IT Support Platform
+
+## 1. Requirement Information
+
+| Field | Value |
+|---|---|
+| Requirement ID | BR-001 |
+| Title | Central IT Support Platform |
+| Priority | Must Have |
+| Stakeholder | Head of IT |
+| Product | NorthStar Enterprise ITSM |
+| Theme | Employee Service Experience |
+| Epic | Central IT Support |
+| User Story | US-001 |
+| ServiceNow Story Number | STRY0010002 |
+| Status | Baselined |
+| Version | 1.0 |
+
+## 2. Business Requirement
+
+NorthStar Bank requires a central IT support platform through which employees can submit IT incidents, raise service requests and track their progress. Incident Management and Service Request Management must operate as distinct processes while remaining accessible through a common employee-facing entry point. The platform must provide controlled access based on user roles.
+
+
+## 3. Stakeholder Decisions
+
+| Decision ID | Decision |
+|---|---|
+| SD-001 | Employees authenticate using existing bank credentials. |
+| SD-002 | Incidents and service requests create separate record types. |
+| SD-003 | Employees can view only the current stage of their submissions. |
+| SD-004 | Employees can submit requests only for themselves. |
+
+## 4. Dependencies
+
+- BR-002 — Incident reporting and progress tracking.
+- BR-003 — Incident classification and routing.
+- BR-005 — Request approvals and fulfilment.
+- BR-007 — Role-based access control.
+
+## 5. Assumptions Requiring Validation
+
+1. Definition and source of an active employee identity.
+2. Authentication integration approach.
+3. Employee-facing status labels and mapping to ServiceNow states.
+4. Email notification failure handling.
+5. Detailed access rules for authorised IT personnel.
+
+## 6. Traceability
+
+BR-001 → US-001 → AC1–AC7 → ServiceNow Configuration → Test Cases → Evidence
+
+## 7. Change History
+
+| Version | Status | Description |
+|---|---|---|
+| 1.0 | Baselined | Initial approved requirement and acceptance criteria |
