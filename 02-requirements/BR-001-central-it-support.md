@@ -20,32 +20,40 @@
 
 NorthStar Bank requires a central IT support platform through which employees can submit IT incidents, raise service requests and track their progress. Incident Management and Service Request Management must operate as distinct processes while remaining accessible through a common employee-facing entry point. The platform must provide controlled access based on user roles.
 
-## 3. User Story — US-001
+## US-002 — Configurable Approval Rules
 
-As an employee, I want a central IT support platform so that I can submit IT incidents and service requests and track their progress from one place.
+**User Story**
 
-## 4. Acceptance Criteria
+As an IT Service Management Process Owner, I want the system to determine approval requirements based on the selected service request type and its classification, so that requests follow the correct business approval policy.
 
-### AC1 — Employee Authentication
-Given an active employee has valid bank credentials, when they authenticate, then they should be granted access to the central IT support platform.
+### Acceptance Criteria
 
-### AC2 — Submission
-Given an employee is logged in, when they submit an IT incident or service request with all mandatory information, then the system should create the corresponding record.
+**AC1 — Standard Software Approval**
+Given an employee submits a request for standard catalog software, when the system evaluates the approval requirements, then the request should proceed without additional approval.
 
-### AC3 — Separate Record Types
-Given an employee submits an incident or service request, when the submission is processed, then the system must create the appropriate separate record type.
+**AC2 — Non-Standard Software Approval**
+Given an employee submits a request for non-standard software, when the system evaluates the approval requirements, then the request must be routed to the Reporting Manager for approval.
 
-### AC4 — Progress Tracking
-Given an employee has submitted an incident or service request, when they access the tracking section, then they should be able to view its current stage.
+**AC3 — Standard Application Access Approval**
+Given an employee submits a request for standard application access, when the system evaluates the approval requirements, then the request must be routed sequentially to the Reporting Manager and Application Owner for approval.
 
-### AC5 — Record Visibility
-Given an employee is logged in, when they access their submissions, then they should only be able to view records they are authorised to access.
+**AC4 — Privileged Application Access Approval**
+Given an employee submits a request for privileged application access, when the system evaluates the approval requirements, then the request must be routed sequentially to the Reporting Manager, Application Owner, and Information Security for approval.
 
-### AC6 — Submission Confirmation
-Given an employee successfully submits a request or incident, when the record is created, then the system should send an email confirmation containing its unique reference number.
+**AC5 — Hardware Request Approval**
+Given an employee submits a hardware request, when the system evaluates the approval requirements, then the request must be routed to the Reporting Manager for approval.
 
-### AC7 — Self-Service Submission
-Given an employee is authenticated, when they submit an incident or service request, then the submission must be associated with their own employee identity. They must not be able to change the requester identity to another employee.
+**AC6 — Unmatched Approval Rule**
+Given an employee submits a service request for which no matching approval rule exists, when the system evaluates the approval requirements, then the request must not bypass the approval process and must be flagged for authorised review.
+
+**AC7 — Centralised Approval Rule Management**
+Given approval requirements are defined for different service request types, when an authorised administrator maintains the approval rules, then the system should use the centrally maintained rules to determine the applicable approval requirements.
+
+**AC8 — Authorised Rule Modification**
+Given an approval rule exists, when a user attempts to modify it, then the system must allow the modification only if the user has the required administrative authorisation.
+
+**AC9 — Approval Rule Change History**
+Given an authorised administrator modifies an approval rule, when the change is saved, then the system must retain an auditable record of the change, including the relevant change details and timestamp.
 
 ## 5. Stakeholder Decisions
 
